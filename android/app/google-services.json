@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "431600257401",
+    "project_id": "controller-32fdc",
+    "storage_bucket": "controller-32fdc.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:431600257401:android:e0fd1ca2b452a7735007a8",
+        "android_client_info": {
+          "package_name": "com.example.ps_cafe"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDn4k5PtJU0JB4Bq7KkT_FZz85-JBe_gQM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
