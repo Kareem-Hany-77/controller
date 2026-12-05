@@ -91,6 +91,7 @@ class _LoginScreenState extends State<LoginScreen> {
                 const SizedBox(height: 18),
                 if (!isLogin) ...[
                   AppTextField(
+                    key: const ValueKey('name-field'),
                     label: 'Name',
                     controller: _name,
                     hint: 'Your name',
@@ -98,6 +99,7 @@ class _LoginScreenState extends State<LoginScreen> {
                   const SizedBox(height: 14),
                 ],
                 AppTextField(
+                  key: const ValueKey('phone-field'),
                   label: 'Phone',
                   controller: _phone,
                   hint: '01xxxxxxxxx',
@@ -109,6 +111,7 @@ class _LoginScreenState extends State<LoginScreen> {
                 ),
                 const SizedBox(height: 14),
                 AppTextField(
+                  key: const ValueKey('password-field'),
                   label: 'Password',
                   controller: _password,
                   hint: isLogin ? null : 'At least 6 characters',

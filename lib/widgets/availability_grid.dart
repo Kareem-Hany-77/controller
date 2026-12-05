@@ -82,11 +82,17 @@ class AvailabilityGrid extends StatelessWidget {
     final start = CafeService.slot(day, hour);
     final past = CafeService.isPast(start);
     final free = cafe.isFree(c, start, 1);
-    final Color color = past
-        ? AppColors.muted
-        : free
-            ? AppColors.cyan
-            : AppColors.magenta;
+    // The hour that is happening right now still shows as busy if booked.
+    final ongoing = past &&
+        !free &&
+        DateTime.now().isBefore(start.add(const Duration(hours: 1)));
+    final Color color = ongoing
+        ? AppColors.magenta
+        : past
+            ? AppColors.muted
+            : free
+                ? AppColors.cyan
+                : AppColors.magenta;
     final canTap = !past && free;
     return GestureDetector(
       onTap: canTap ? () => onPickFree(c, hour) : null,
@@ -94,9 +100,10 @@ class AvailabilityGrid extends StatelessWidget {
         height: 40,
         margin: const EdgeInsets.symmetric(horizontal: 2),
         decoration: BoxDecoration(
-          color: AppColors.tint(color, past ? 0.08 : 0.22),
+          color: AppColors.tint(color, (past && !ongoing) ? 0.08 : 0.22),
           borderRadius: BorderRadius.circular(8),
-          border: Border.all(color: AppColors.tint(color, past ? 0.2 : 0.7)),
+          border: Border.all(
+              color: AppColors.tint(color, (past && !ongoing) ? 0.2 : 0.7)),
         ),
       ),
     );

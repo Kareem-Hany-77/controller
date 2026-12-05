@@ -1,4 +1,4 @@
-// ignore_for_file: avoid_types_as_parameter_names, invalid_return_type_for_catch_error
+// ignore_for_file: invalid_return_type_for_catch_error, avoid_types_as_parameter_names
 
 import 'dart:async';
 import 'dart:math' as math;
@@ -307,11 +307,9 @@ class CafeService extends ChangeNotifier {
   int maxHoursFor(int startHour) =>
       math.max(1, math.min(maxBookingHours, _closeHour - startHour));
 
-  /// A slot that already started (before the current hour) cannot be booked.
-  static bool isPast(DateTime start) {
-    final now = DateTime.now();
-    return start.isBefore(DateTime(now.year, now.month, now.day, now.hour));
-  }
+  /// A slot that has started (its start time is now or earlier) cannot be
+  /// booked: at 3:00 the 3-4 slot closes, at 2:59 it can still be booked.
+  static bool isPast(DateTime start) => !start.isAfter(DateTime.now());
 
   /// Is the PS free for every hour of [start] .. [start] + [hours]?
   bool isFree(

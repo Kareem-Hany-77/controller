@@ -48,7 +48,9 @@ class _AppTextFieldState extends State<AppTextField> {
         const SizedBox(height: 6),
         TextField(
           controller: widget.controller,
-          obscureText: _hidden,
+          // Only a password field can hide its text, even if Flutter reuses
+          // an old field's state for a different one.
+          obscureText: widget.obscure && _hidden,
           readOnly: widget.readOnly,
           keyboardType: widget.keyboardType,
           inputFormatters: widget.inputFormatters,
