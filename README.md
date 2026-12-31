@@ -188,6 +188,6 @@ Customers register inside the app. Change the admin password before real use.
 
 <div align="center">
 
-**Made by Kareem, Alaa, Amr and Amir** 🎮
+**Made by Kareem, Alaa, Amr, Amir and Mohamed** 🎮
 
 </div>
