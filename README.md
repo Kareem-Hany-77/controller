@@ -1,6 +1,6 @@
 <div align="center">
 
-# 🎮 PS CAFE
+# 🎮 CONTROLLER
 
 ### Book your PlayStation in seconds
 
@@ -23,7 +23,7 @@
 
 ## 💡 About
 
-**PS Cafe** is a Flutter app for an online PlayStation cafe. Customers book a PS4 or PS5 by date, start time and hours, choose their controllers and get a QR code. The admin receives bookings, accepts or rejects them, scans the QR code on arrival and manages consoles and prices.
+**Controller** is a Flutter app for an online PlayStation cafe. Customers book a PS4 or PS5 by date, start time and hours, choose their controllers and get a QR code. The admin receives bookings, accepts or rejects them, scans the QR code on arrival and manages consoles and prices.
 
 ## ✨ Features
 
