@@ -101,8 +101,8 @@ lib/
 ### Run the app
 
 ```bash
-git clone <your-repository-url>
-cd ps_cafe
+git clone https://github.com/Kareem-Hany-77/controller.git
+cd controller
 flutter pub get
 flutter run
 ```
